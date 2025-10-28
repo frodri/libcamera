@@ -682,6 +682,18 @@ controls:
         \sa ColourTemperature
       size: [3,3]
 
+  - RawHistogram:
+      type: int32_t
+      description: |
+        The array that holds the low and high bins of the RAW R,G,B histogram. 
+      size: [3,128]
+  
+  - RawHistogramExt:
+      type: int32_t
+      description: |
+        The array that holds extra stats from the RAW R,G,B histogram.  
+      size: [3,3]
+
   - ScalerCrop:
       type: Rectangle
       direction: inout

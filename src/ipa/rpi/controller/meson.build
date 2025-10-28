@@ -11,6 +11,7 @@ rpi_ipa_controller_sources = files([
     'rpi/alsc.cpp',
     'rpi/awb.cpp',
     'rpi/black_level.cpp',
+    'rpi/raw_histogram.cpp',
     'rpi/cac.cpp',
     'rpi/ccm.cpp',
     'rpi/contrast.cpp',
